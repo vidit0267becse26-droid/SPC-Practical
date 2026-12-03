@@ -1,0 +1,13 @@
+// to reverse the digits of an integer.
+#include <stdio.h>
+
+int main(void) {
+    int n, rev = 0;
+    scanf("%d", &n);
+    while (n > 0) {
+        rev = rev * 10 + (n % 10);
+        n /= 10;
+    }
+    printf("Reversed: %d\n", rev);
+    return 0;
+}
